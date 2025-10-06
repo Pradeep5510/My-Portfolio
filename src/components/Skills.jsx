@@ -4,7 +4,8 @@ function Skills() {
   const skills = [
     "Languages: Rust, Solidity, Motoko, TypeScript, JavaScript, HTML/CSS, SQL, Python, C, React",
     "Blockchain & Web3: Smart Contract Development, dApp Development (Ethereum, ICP), Web3.js, Ethers.js,Hardhat, Remix, Metamask, WalletConnect",
-    "Tools & Platforms: Git, GitHub, Postman, Figma(UI/UX), npm, Yarn, Command-Line Interface (CLI) Development,Other Skills: RESTful API Integration, Responsive Web Design, Agile & Version Control Practices" 
+    "Tools & Platforms: Git, GitHub, Postman, Figma(UI/UX), npm, Yarn, Command-Line Interface (CLI) Development",
+    "Other Skills: RESTful API Integration, Responsive Web Design, Agile & Version Control Practices" 
   ];
 
   return (
@@ -13,7 +14,7 @@ function Skills() {
       <div className="cards-container">
         <div className="skills">
            {skills.map((skill) => (
-          <div key={skill} className="card">{skill}</div>
+          <div key={skill} className="card"> <b>{skill}</b> </div>
         ))}
         </div>
        
@@ -21,5 +22,4 @@ function Skills() {
     </section>
   );
 }
-
 export default Skills;
