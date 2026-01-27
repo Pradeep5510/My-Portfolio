@@ -16,7 +16,7 @@ function About() {
          integrations.
       </p> <br />
       <p>
-        My projects include crowdfunding dApps, decentralised banking ssytem, and Web3
+        My projects include  PBRO Web3 Gaming Platform, Crowdfunding dApps, decentralised banking systems, and Web3
         dashboards that connect blockchain backends with modern  <b>React frontends</b> . I have also worked
         with <b>Hardhat, ethers.js, and web3.js</b>  to deploy and test smart contracts while integrating
         them with responsive UIs.
