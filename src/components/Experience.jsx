@@ -23,7 +23,7 @@ function Experience() {
       title: "Web & Blockchain Development",
       period: "2023 - Present",
       details:
-        "Focused on blockchain development and decentralized applications. Key projects include:\n\n" +
+        "Focused on blockchain development and decentralised applications. Key projects include:\n\n" +
         "• Developed an NGO website with responsive UI/UX to support community initiatives.\n" +
         "• Built a Crowdfunding Platform dApp using Solidity, Hardhat, and ethers.js for secure campaign creation and contributions.\n" +
         "• Created Crypto World – a React + Bootstrap project integrating live crypto market data through APIs.\n\n" +
